@@ -46,6 +46,11 @@ Use SoX to convert your .wav file into a raw format:
 Next, use raw2spcm to generate the final SPCM file:
 `raw2spcm file_name.raw file_name.pcm 27500 2`
 
+## Notes on Creating CDs
+If you want to run files from the CD, they should be in CUE/BIN format. While mixed-mode discs containing both audio tracks and binary data are supported, I generally recommend using a binary-only format for simplicity.
+
+The easiest way to do this is using UltraISO. Create a Data CD/DVD Image then drop the files onto disc and save as *.bin/*.cue. If anyone has a cheaper/easier/open source method for Windows. Feel free to submit an update to this section.
+
 ## SGDK API for the Driver
 
 ```
